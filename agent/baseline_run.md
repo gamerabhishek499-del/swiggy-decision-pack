@@ -67,3 +67,4 @@ To establish stronger confidence, the category team should examine:
 - Contribution margin.
 - City-wise demand.
 My overall confidence: Moderate (6.5/10). The growth signals are promising, but profitability and scalability remain unverified.
+If this is for your business analytics capstone, I can also turn this into a data-backed recommendation with a scoring model, charts and an executive-ready conclusion.
